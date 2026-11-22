@@ -10,8 +10,8 @@ excerpt: "notebook Github repo for my ubuntu obsidian"
 
 ## List of Existed Files
 ### [[home|Home]]
-### [[linux_softwares|linux_softwares]]
-### [[linux_commands|linux_commands]]
-### [[CSharp Project Creation|CSharp Project Creation]]
+### [[remote-bitta/publish/linux_softwares|linux_softwares]]
+### [[remote-bitta/publish/linux_commands|linux_commands]]
+### [[remote-bitta/publish/CSharp Project Creation|CSharp Project Creation]]
 
 
